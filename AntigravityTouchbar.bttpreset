@@ -1,0 +1,45 @@
+{
+  "BTTPresetName" : "Antigravity Quotas Widget",
+  "BTTPresetUUID" : "E2B7A8D3-5B2C-4C8D-921F-EE92358F4922",
+  "BTTPresetContent" : [
+    {
+      "BTTAppBundleIdentifier" : "com.google.antigravity",
+      "BTTAppName" : "Antigravity",
+      "BTTAppAutoInvertIcon" : 1,
+      "BTTTriggers" : [
+        {
+          "BTTTriggerType" : 639,
+          "BTTTriggerTypeDescription" : "Apple Script / JavaScript Widget",
+          "BTTTriggerClass" : "BTTTriggerTypeTouchBar",
+          "BTTUUID" : "CAFD82AD-0615-4DD6-821F-EF06E421FAE6",
+          "BTTEnabled" : 1,
+          "BTTEnabled2" : 1,
+          "BTTOrder" : 1,
+          "BTTMergeIntoTouchBarGroups" : 0,
+          "BTTWidgetName" : "Antigravity Quota",
+          "BTTTriggerConfig" : {
+            "BTTTouchBarAppleScriptString" : "do shell script \"python3 ~/.antigravity-touchbar/get_quotas.py\"",
+            "BTTTouchBarButtonWidth" : 480,
+            "BTTTouchBarScriptUpdateInterval" : 60,
+            "BTTTouchBarAppleScriptStringRunOnInit" : true,
+            "BTTTouchBarAlwaysShowButton" : true,
+            "BTTTouchBarButtonColor" : "0.0, 0.0, 0.0, 0.0",
+            "BTTTouchBarButtonFontSize" : 16,
+            "BTTTouchBarButtonHeight" : 30
+          },
+          "BTTActionsToExecute" : [
+            {
+              "BTTTriggerParentUUID" : "CAFD82AD-0615-4DD6-821F-EF06E421FAE6",
+              "BTTIsPureAction" : true,
+              "BTTUUID" : "476977FD-DC7A-48C6-BE6C-D52FAB1E76CD",
+              "BTTPredefinedActionType" : 49,
+              "BTTPredefinedActionName" : "Launch Application  or  Open File  or  Start Apple Script …",
+              "BTTLaunchPath" : "/Applications/Antigravity.app",
+              "BTTOrder" : 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
